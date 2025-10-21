@@ -1,4 +1,4 @@
-# ⚡ NovaOil Energy Corporation Landing Website
+# ⚡ NovaOil Energy Corporation Landing Page Website
 
 A modern, responsive website for NovaOil Energy Corporation showcasing energy solutions, services, projects, and contact information with interactive and professional design elements.
 
@@ -19,10 +19,11 @@ A modern, responsive website for NovaOil Energy Corporation showcasing energy so
 - CSS3 (Variables, animations, transitions)
 - Optional JavaScript for interactive elements
 
-#👩‍💻 Developer
+## 👩‍💻 Developer
 Rhon Jon G. Romero 📫 ejromero294@gmail.com 💼 (https://github.com/Git-branches)
 
 ## 🚀 Installation
 1. Clone the repository:
    ```bash
    git clone https://github.com/yourusername/novaoil-website.git
+
