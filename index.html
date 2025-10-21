@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NovaOil Energy Corporation | Powering the Future</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Animated Background Particles -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="logo">
+            <span class="logo-text">Nova<span class="logo-accent">Oil</span></span>
+            <div class="logo-underline"></div>
+        </div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Floating Buttons -->
+    <div class="floating-buttons">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+            <span class="toggle-icon">🌙</span>
+        </button>
+        <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+            <span class="scroll-icon">↑</span>
+        </button>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-badge">Industry Leader Since 1995</div>
+            <h1 class="hero-title">
+                <span class="word">Powering</span>
+                <span class="word">the</span>
+                <span class="word">Future</span>
+                <span class="word">of</span>
+                <span class="word">Energy</span>
+            </h1>
+            <p class="hero-subtitle">Delivering reliable oil and energy solutions worldwide with innovation and sustainability</p>
+            <div class="hero-buttons">
+                <button class="cta-button primary" onclick="scrollToContact()">
+                    <span>Get in Touch</span>
+                    <div class="button-glow"></div>
+                </button>
+                <button class="cta-button secondary" onclick="scrollToAbout()">
+                    <span>Learn More</span>
+                </button>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <div class="scroll-text">Scroll to explore</div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="stat-item">
+            <div class="stat-number" data-target="30">1</div>
+            <div class="stat-label">Years of Excellence</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-number" data-target="150">0</div>
+            <div class="stat-label">Countries Served</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-number" data-target="500">0</div>
+            <div class="stat-label">Projects Completed</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-number" data-target="10000">0</div>
+            <div class="stat-label">Team Members</div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-image">
+            <div class="image-overlay"></div>
+        </div>
+        <div class="about-content">
+            <div class="section-label">Who We Are</div>
+            <h2 class="section-heading">About NovaOil</h2>
+            <div class="decorative-line"></div>
+            <p class="about-text">NovaOil Energy Corporation is a <span class="highlight">leading global energy company</span> committed to delivering innovative oil and energy solutions that power industries and communities worldwide.</p>
+            <p class="about-text">With <span class="highlight">over 30 years of expertise</span>, we've built a reputation for operational excellence, sustainable practices, and unwavering reliability in every project we undertake.</p>
+            <p class="about-text">Our mission is to bridge the gap between traditional energy demands and sustainable innovation, ensuring a balanced energy future for generations to come.</p>
+            <div class="about-features">
+                <div class="feature-item">
+                    <div class="feature-icon">🎯</div>
+                    <div class="feature-text">Mission-Driven Excellence</div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">🌍</div>
+                    <div class="feature-text">Global Reach</div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">♻️</div>
+                    <div class="feature-text">Sustainable Future</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="section-header">
+            <div class="section-label center">What We Do</div>
+            <h2 class="section-title">Our Services</h2>
+            <div class="decorative-line center"></div>
+        </div>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">⚡</div>
+                <div class="service-number">01</div>
+                <h3>Exploration & Production</h3>
+                <p>Advanced exploration technologies and efficient production methods to maximize resource recovery while minimizing environmental impact.</p>
+                <div class="service-hover-effect"></div>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🏭</div>
+                <div class="service-number">02</div>
+                <h3>Refining & Distribution</h3>
+                <p>State-of-the-art refining facilities ensuring high-quality products delivered through our extensive distribution network.</p>
+                <div class="service-hover-effect"></div>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🚚</div>
+                <div class="service-number">03</div>
+                <h3>Logistics & Supply Chain</h3>
+                <p>Seamless logistics operations guaranteeing timely delivery and supply chain optimization across global markets.</p>
+                <div class="service-hover-effect"></div>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🌱</div>
+                <div class="service-number">04</div>
+                <h3>Sustainable Energy Development</h3>
+                <p>Investing in renewable energy initiatives and sustainable practices to create a cleaner energy future.</p>
+                <div class="service-hover-effect"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="section-header">
+            <div class="section-label center">Our Work</div>
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="decorative-line center"></div>
+        </div>
+        <div class="projects-grid">
+            <div class="project-card">
+                <img src="https://images.unsplash.com/photo-1545558014-8692077e9b5c?w=800" alt="North Sea Operations">
+                <div class="project-overlay">
+                    <div class="project-content">
+                        <h3>North Sea Operations</h3>
+                        <p>Norway & United Kingdom</p>
+                        <div class="project-link">View Project →</div>
+                    </div>
+                </div>
+                <div class="project-shine"></div>
+            </div>
+            <div class="project-card">
+                <img src="https://images.unsplash.com/photo-1611273426858-450d8e3c9fce?w=800" alt="Middle East Refinery">
+                <div class="project-overlay">
+                    <div class="project-content">
+                        <h3>Advanced Refinery Complex</h3>
+                        <p>Abu Dhabi, UAE</p>
+                        <div class="project-link">View Project →</div>
+                    </div>
+                </div>
+                <div class="project-shine"></div>
+            </div>
+            <div class="project-card">
+                <img src="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=800" alt="Solar Integration">
+                <div class="project-overlay">
+                    <div class="project-content">
+                        <h3>Solar Integration Project</h3>
+                        <p>California, USA</p>
+                        <div class="project-link">View Project →</div>
+                    </div>
+                </div>
+                <div class="project-shine"></div>
+            </div>
+            <div class="project-card">
+                <img src="https://images.unsplash.com/photo-1615729947596-a598e5de0ab3?w=800" alt="Pipeline Infrastructure">
+                <div class="project-overlay">
+                    <div class="project-content">
+                        <h3>Trans-Continental Pipeline</h3>
+                        <p>Texas to Louisiana, USA</p>
+                        <div class="project-link">View Project →</div>
+                    </div>
+                </div>
+                <div class="project-shine"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="contact-background"></div>
+        <div class="contact-content">
+            <div class="section-label light center">Get In Touch</div>
+            <h2 class="contact-title">Let's Connect</h2>
+            <div class="decorative-line center light"></div>
+            <p class="contact-email">
+                <span class="email-icon">✉️</span>
+                info@novaoil.com
+            </p>
+            <form class="contact-form" id="contactForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" placeholder="Enter your name" required>
+                        <div class="input-line"></div>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" placeholder="Enter your email" required>
+                        <div class="input-line"></div>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" placeholder="Enter subject" required>
+                    <div class="input-line"></div>
+                </div>
+                <div class="form-group">
+                    <label for="message">Your Message</label>
+                    <textarea id="message" placeholder="Enter your message" required></textarea>
+                    <div class="input-line"></div>
+                </div>
+                <button type="submit" class="submit-button">
+                    <span>Send Message</span>
+                    <div class="button-shine"></div>
+                </button>
+                <div class="form-message" id="formMessage" role="alert"></div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <span class="logo-text">Nova<span class="logo-accent">Oil</span></span>
+                        <div class="logo-underline"></div>
+                    </div>
+                    <p class="footer-description">NovaOil Energy Corporation is a global leader in energy solutions, committed to innovation, sustainability, and excellence since 1995.</p>
+                </div>
+                <div class="footer-column">
+                    <h3 class="footer-heading">Quick Links</h3>
+                    <div class="footer-links">
+                        <a href="#home">Home</a>
+                        <a href="#about">About</a>
+                        <a href="#services">Services</a>
+                        <a href="#projects">Projects</a>
+                        <a href="#contact">Contact</a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3 class="footer-heading">Contact Us</h3>
+                    <p class="footer-contact">Email: <a href="mailto:info@novaoil.com">info@novaoil.com</a></p>
+                    <p class="footer-contact">Phone: +1 (800) 555-1234</p>
+                    <p class="footer-contact">Address: 123 Energy Lane, Houston, TX 77001, USA</p>
+                </div>
+                <div class="footer-column">
+                    <h3 class="footer-heading">Stay Updated</h3>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <div class="form-group">
+                            <label for="newsletterEmail">Your Email</label>
+                            <input type="email" id="newsletterEmail" placeholder="Enter your email" required>
+                            <div class="input-line"></div>
+                        </div>
+                        <button type="submit" class="submit-button newsletter-button">
+                            <span>Subscribe</span>
+                            <div class="button-shine"></div>
+                        </button>
+                        <div class="form-message" id="newsletterMessage" role="alert"></div>
+                    </form>
+                </div>
+            </div>
+            <div class="social-icons">
+                <a href="#" aria-label="LinkedIn" class="social-icon">
+                    <span>in</span>
+                </a>
+                <a href="#" aria-label="Twitter" class="social-icon">
+                    <span>𝕏</span>
+                </a>
+                <a href="#" aria-label="Facebook" class="social-icon">
+                    <span>f</span>
+                </a>
+                <a href="#" aria-label="Instagram" class="social-icon">
+                    <span>📷</span>
+                </a>
+            </div>
+            <p class="copyright">© 2025 NovaOil Energy Corporation. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
